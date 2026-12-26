@@ -1,24 +1,53 @@
-EWZau94ul4O44Un/tPIJYALnEO8aIXIsT9tfp7dyU2pw6fX+W4N6oxkUK0mepqcFhlhm6abvlZdvNy4TqowlBEi1+RLqSZ831oemIn2Hvb1n3Gu7SkHaXaP3t6uiEVlAk9ERaHA2zkvSAJmG46tgXIGIzEeSJRZgFb1eAAJR9DcTpPLkemE1pIDPSyzMPwvnjX8gsldd+VwB/T4Kdm2mgmVw0ulCUEPsZ9hpZbMTKCsV5j1NbgyZe/z+DvtPg4lMSKTX9Q1IJpEX7beUlUOjwzPhWCMUMAbPLc9+1dvgLDJs6zh99hvvIS2uavv/dVjFbFQLmfQQCB9g4vO1SDvkKCUaxzcKcfjT72U5jybLClSkcR9MbtZCNc+gAexFPmvKJvppUp0kz11Fa8Ky8LLDR32ZDWrr3VVytjrnrQotFqXJqprJ3AXPYR+l1zBCkh6nTm11iy4rm+Qvwmto7T1tIM9cOP0zcPWlyWgiXsUpyQCIxAHqiVoDYZ8GFLISdXO+
+ryWS4ypcTJAoXqxkFKkNuMD+Uwvs0FEDMqEXUWYkzgX4Qjv+Qn4ZoI9+JtRqQcEUSWbBhIkrkG8YHOc+OJNKknIM83eumpTRfdacrU0z7EBbk7MHnjDx+QGgAAfT9nfqbFEVpI7mdv9O/TAd7aKSTxUiJE9eM8YN207VundPIjcWK8RF8ZdvwVyEuOiEV1qpxwhQoVo1qfeVnlmvVHNnbXD/GW1YH6SKVOO2UJL7yxm286VDGgDIFKwZZuQOeI9qn/NdIeES3TZirnaFwC6hWKV6Bzz5XRz7pCkMFbTTFtMyjwRg3mJrhjUvALYocrHWItEtUD+51/rLWN5gix2RbV6/9H3ZgfCqW2CFCl/IxX9BDgXpXTRBFpZBxHBf5fWdEjVTHA+Mxf4DCQcFK0RS2aU8fwx2wqDaF6a0MNYHK7la7+knHNds+o8XUN/CYaqI7QiNQ/bcpwYdJBDCA9vWxcYOCbaiIp8BqDia0+RAuVQUs7sRpPzBfQOdeiFUSTfa
 {
-	"catalogo": 2,
+	"catalogo": 3,
 	"versoes": [
 		{
 			"base": 1,
+			"nome": "Online, teste 15",
+			"numero": 84,
+			"pacotes": [
+				{
+					"arquivo": "arte-92815619f9424228.pck",
+					"sha256": "0d02fd6e2ddf2babc769162a53a264f5c719745d5201e928db491cb04721fa4c",
+					"tamanho": 16022056
+				},
+				{
+					"arquivo": "jogo-4967e6b3d1011905.pck",
+					"sha256": "0208dc9123161b6bf4ddb116bed02e1c67467b013fe2937e9c7eaf63252bb450",
+					"tamanho": 2332396
+				}
+			],
+			"tamanho": 18354452,
+			"variaveis": {
+				"heroi_pos": {
+					"tipo": "vec3",
+					"valor": "Vector3(0, 0, 0)"
+				},
+				"neve": {
+					"tipo": "float",
+					"valor": "0.0"
+				}
+			},
+			"versao": "Online, teste 15/16/30ee309bf5a9"
+		},
+		{
+			"base": 1.0,
 			"nome": "Online, teste 14",
-			"numero": 82,
+			"numero": 82.0,
 			"pacotes": [
 				{
 					"arquivo": "arte-1b04cfeb3dafa4e3.pck",
 					"sha256": "d920f0ec91551cccba1e688e342d1cb803dfabd0d981b04666534c4750b07e1f",
-					"tamanho": 15027880
+					"tamanho": 15027880.0
 				},
 				{
 					"arquivo": "jogo-9f486c14ccfc84bc.pck",
 					"sha256": "1e1775bbd4e3efc13b496224878ec87e67510083a42c02c0b1ef4ba1042fae3d",
-					"tamanho": 1968028
+					"tamanho": 1968028.0
 				}
 			],
-			"tamanho": 16995908,
+			"tamanho": 16995908.0,
 			"variaveis": {
 				"heroi_pos": {
 					"tipo": "vec3",
