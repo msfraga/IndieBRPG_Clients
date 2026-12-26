@@ -1,0 +1,35 @@
+DzEMiaiiE8KkQILg7bkDruEzuPcZTkmCfOnxLkkAgRN6cWaDOqB5Z4ln+qO7lrzmOhIVJfEMSvL1BVJ9T0Csqnq4hE7oGYGB2fqHClKsohBpDLaxWAMKnBzpB16oS0AcTWk15ZId6uMPMEClk2w5KPNwJgjrtn8RjCyHcON6k6KkC9m7vQArrg+vUXMVcPhCZByCdNEvMZ9Fsywf+sTA3hwkbOIrIIKK5yunGKBBi+eRQX+L0Hgf468weHbOMMW8bpKnNdZ2JBNK/4euNGRPXdJUvm1yVNlhq9wJysX68Mr8ncAtD/+8NDdxk65WYM+Qb4JJ64ur71aeq7XM9CTosH6Cwn+3sGyHXU4xuNWCmUyIz07Cx7ZOQ4ANphjQpJUTEXbdF5uezRwggAafc+C2+7xj3bIE+C9ohDKULgoUL3rResnZk8UhzhRcKTdyoLuXyg4CZeaV3v4n3yji7qYt/0/a2rfm8vNk5c6o5lH98qrsuZTR12axcKoDz3gqHdp6
+{
+	"catalogo": 1,
+	"versoes": [
+		{
+			"base": 1,
+			"nome": "Online, teste 14",
+			"numero": 80,
+			"pacotes": [
+				{
+					"arquivo": "arte-1b04cfeb3dafa4e3.pck",
+					"sha256": "d920f0ec91551cccba1e688e342d1cb803dfabd0d981b04666534c4750b07e1f",
+					"tamanho": 15027880
+				},
+				{
+					"arquivo": "jogo-17d40f44534ba2cc.pck",
+					"sha256": "b3a71682a609c890eff5f74d74143a3f9162b8e5ecae43e6950509e7ea7f6995",
+					"tamanho": 1968028
+				}
+			],
+			"tamanho": 16995908,
+			"variaveis": {
+				"heroi_pos": {
+					"tipo": "vec3",
+					"valor": "Vector3(0, 0, 0)"
+				},
+				"neve": {
+					"tipo": "float",
+					"valor": "0.0"
+				}
+			},
+			"versao": "Online, teste 14/15/6d6bc41dcdfb"
+		}
+	]
+}
