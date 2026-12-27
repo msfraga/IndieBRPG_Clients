@@ -1,11 +1,11 @@
-EUo1xTaRMdCtV/9XCnPP/4gGsdA+9zswtKPIf66AhKBlSF6uIjnaN/9LuCVGkYzqrgGke/UmXlS6QrVWoDoVP1rlJ7/uO1wpkvITbgF/Eon2wky7Xgqvfx6vNcgXFyI/xbXbk83VPHTMonreC2/+X3lJsvVazGktavn3vkn2s+GKfJcvDNMaoUO89KIo8+iB34iYxnzpjfPIKLXMZ2Q0Cqq76//C5HAQoSWNsoghBRopEfmASNAD5LE5Dz/Gqo1tCp2HgrOnyB7+Q4dd9yUBl5ucrAwT9m5K19G08YqiwJdwSl4ZoPOL135iqV9SCubqf90by3zYq/ICvnQpqRE0xrdRDb62pj0OagmNgqEJuDtDkmmBLeTyvBrkNPmQ2bxc13BCvUFTa8u2XeVagfl8e2O5JSUscmHx5hpe1U/wXrZdWhBtAG34mHIFuu5cTxVWTlw161C2ZwEnZhnrxGrRGrPeJZYRU+10U69ZHnP2HEJOPO8KtxcMqIhw9PUcQNVu
+unWBebG2TUyS7senFVbi2kyl9dpGgi5/V1nRJSg0Pkfm2OJYIO0xoJKyoYA5yaTruC3d2WqPOexh+FMOs2rBgjR9CnHMt54UxAcQJEy+UEFV1bce7Q/wGDLAWL8Qp0EeCkw30AGul6UpdKbdsNW6BbtzbI8yYeKDS8lLmib5KL+F9wV2X7qkCxkw9mcGz/XnEMECD2qyiN5nrJMGGBDikUqCwHJ/1VWg4ujFxDaS5K7TJ7QMV6cqufRmiPtbTHrqCq9lcnAa+HvRC2vePtF3RAC44l/cY8DdsOzSQlLmZl2cL7CSDeR2Ixk7uSW18ltfApzHcz2dSJ0d+0AKQz4p6g3glv5jkFeh5WNUEnOiY8D+k3daPRqk8LGXk5yCQoc+/zOrDZmIENmQ7qAze/4YeGBwVZR4SpewMYofFvbHA0qXkinAijPCT6xaxeqhOedGvXQd58B6NEW0yY4FjNMwxXKKxKFW60l0edKg8nwKInGvdl+hVU3/XFRD1ME/zpzU
 {
-	"catalogo": 7,
+	"catalogo": 8,
 	"versoes": [
 		{
 			"base": 1,
 			"nome": "Online, teste 16",
-			"numero": 89,
+			"numero": 90,
 			"pacotes": [
 				{
 					"arquivo": "arte-92815619f9424228.pck",
@@ -13,12 +13,41 @@ EUo1xTaRMdCtV/9XCnPP/4gGsdA+9zswtKPIf66AhKBlSF6uIjnaN/9LuCVGkYzqrgGke/UmXlS6QrVW
 					"tamanho": 16022056
 				},
 				{
-					"arquivo": "jogo-18b0894f45c3b8ba.pck",
-					"sha256": "19c619abe252a9d870fca5baa655db7b7bffcbd539734628ac6ece82a589812d",
-					"tamanho": 2411864
+					"arquivo": "jogo-c787cc0f33638ea2.pck",
+					"sha256": "750cc0609159908916fb483a2764af3027193d54c03bcf07a0228fa12dfc95ff",
+					"tamanho": 2424448
 				}
 			],
-			"tamanho": 18433920,
+			"tamanho": 18446504,
+			"variaveis": {
+				"heroi_pos": {
+					"tipo": "vec3",
+					"valor": "Vector3(0, 0, 0)"
+				},
+				"neve": {
+					"tipo": "float",
+					"valor": "0.0"
+				}
+			},
+			"versao": "Online, teste 16/17/555a7e832cb4"
+		},
+		{
+			"base": 1.0,
+			"nome": "Online, teste 16",
+			"numero": 89.0,
+			"pacotes": [
+				{
+					"arquivo": "arte-92815619f9424228.pck",
+					"sha256": "0d02fd6e2ddf2babc769162a53a264f5c719745d5201e928db491cb04721fa4c",
+					"tamanho": 16022056.0
+				},
+				{
+					"arquivo": "jogo-18b0894f45c3b8ba.pck",
+					"sha256": "19c619abe252a9d870fca5baa655db7b7bffcbd539734628ac6ece82a589812d",
+					"tamanho": 2411864.0
+				}
+			],
+			"tamanho": 18433920.0,
 			"variaveis": {
 				"heroi_pos": {
 					"tipo": "vec3",
