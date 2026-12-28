@@ -1,11 +1,11 @@
-dHv6CoQtef+/Du5vsurpcDGiVrRLJprId6T1M+DamTmahHePw7lkIQqiJcwrWdsUFPY7bPeL4NfMzPKLEI0njSSAj9+0JhMJQvlECjbET+Y/QerNCvghrRNy+ujbFEFmGj6UVwV8KjLIt4qVtmfaGr2j3ZBtFAwgcRAqAnGmaICv1EubS2qR8lE16PyPDZ+3igJEggyyS3Ts+ZqG5TEPxScJIF9ea4VJUfgOMbKK+deFsh3NO5M0tkVqBZF2wteJcjtx1hiknrS1XcQ+Wm0vaPL7/INXtTNKXCcRn2LFPgeUD05yb+if7uDJz/F9NgA+a134nVchUV27uXv+ORkFwckkSNiIVocSQZ4/zdXpAIzDWVBQuAMbullm02cPo4yO+0Wj8556f1Q4aGDGxxXlZ0mooCxKieO4RbM2V1yfQ2bbXTNEk0xZEnIqHqZes52GDhouBmQCBChBjIKFvvFNFyFfYCgWxtylNZ1l6oOG7HUdKUg8DEgC5Tkd25zeM3W7
+Y5KgeqnX4oVzaRnQJ0tsft1RlkQrXNBlgr/+pSkS66O+jUTpR5sBb+QPmmbSPHbAFIFbyXmYAE2kgzutOW/VRUkQz9FtNnkqjkbIxTKIIzkR2AfUsm54YDEIFtfaHqIFWlHEUtD7F4FpaEoiLEGVdw+N7hZfEhpEOXwGB+ISASbXb2Wus8ateZx7T/soIeUtjxDQpCPEOh8t9yJFyZMIkCxoN/+cW+yNv7bx0fCJmG8eo7pMAaykVheQqW3HMWuRLA8PUHKXnd1hMV7y5ch7f9ZS0OUqF0yptvYWiFdcfz9kTINFB0NB7f7nMB9MBf2C0qYr/K2JgeXYV35xx/YSbQwBMi4jDkpjPu4WTuc8sNio6g+cRHL14ETyKU5iqGo4QAcX99ZT0axm6fnOvhfvAt8GPuoBwGxhRQuqiqarwXJpOgvTn1f1jOAuR+aIXTNO4YHliQQryq1EZxwElMIUeDdToULoKVrk0D2GJXOKsRLzYAblcwbyCm8+OyHNMmkg
 {
-	"catalogo": 26,
+	"catalogo": 27,
 	"versoes": [
 		{
 			"base": 1,
-			"nome": "Versão 1.0.31",
-			"numero": 135,
+			"nome": "Versão 1.0.32",
+			"numero": 136,
 			"pacotes": [
 				{
 					"arquivo": "arte-36d81b29ca38fbdb.pck",
@@ -13,12 +13,41 @@ dHv6CoQtef+/Du5vsurpcDGiVrRLJprId6T1M+DamTmahHePw7lkIQqiJcwrWdsUFPY7bPeL4NfMzPKL
 					"tamanho": 20663540
 				},
 				{
-					"arquivo": "jogo-7904810d69af0608.pck",
-					"sha256": "3fd91a3cc6fb5be700703d2a23c64116bcf34a1d1343aa93f6450ca24196c261",
-					"tamanho": 3752320
+					"arquivo": "jogo-422560338c790dde.pck",
+					"sha256": "df5d2282d3cceabddf64f7f786e64336d0630fca22d949f03f9c99a8886eaf07",
+					"tamanho": 3753792
 				}
 			],
-			"tamanho": 24415860,
+			"tamanho": 24417332,
+			"variaveis": {
+				"heroi_pos": {
+					"tipo": "vec3",
+					"valor": "Vector3(0, 0, 0)"
+				},
+				"neve": {
+					"tipo": "float",
+					"valor": "0.0"
+				}
+			},
+			"versao": "Versão 1.0.32/29/0a5cee87a07c"
+		},
+		{
+			"base": 1.0,
+			"nome": "Versão 1.0.31",
+			"numero": 135.0,
+			"pacotes": [
+				{
+					"arquivo": "arte-36d81b29ca38fbdb.pck",
+					"sha256": "6e7b03613d68c0724aeff3eea1485a9b7f576f8febec7bcba56841c6e4866988",
+					"tamanho": 20663540.0
+				},
+				{
+					"arquivo": "jogo-7904810d69af0608.pck",
+					"sha256": "3fd91a3cc6fb5be700703d2a23c64116bcf34a1d1343aa93f6450ca24196c261",
+					"tamanho": 3752320.0
+				}
+			],
+			"tamanho": 24415860.0,
 			"variaveis": {
 				"heroi_pos": {
 					"tipo": "vec3",
@@ -59,35 +88,6 @@ dHv6CoQtef+/Du5vsurpcDGiVrRLJprId6T1M+DamTmahHePw7lkIQqiJcwrWdsUFPY7bPeL4NfMzPKL
 				}
 			},
 			"versao": "Versão 1.0.30/28/e2136a616094"
-		},
-		{
-			"base": 1.0,
-			"nome": "Versão 1.0.29",
-			"numero": 133.0,
-			"pacotes": [
-				{
-					"arquivo": "arte-36d81b29ca38fbdb.pck",
-					"sha256": "6e7b03613d68c0724aeff3eea1485a9b7f576f8febec7bcba56841c6e4866988",
-					"tamanho": 20663540.0
-				},
-				{
-					"arquivo": "jogo-3278bdaf5321bd24.pck",
-					"sha256": "3a6de34bc9a7f717c67aa5efad76a487b1f50388f5864071e82e866be20976d6",
-					"tamanho": 3729636.0
-				}
-			],
-			"tamanho": 24393176.0,
-			"variaveis": {
-				"heroi_pos": {
-					"tipo": "vec3",
-					"valor": "Vector3(0, 0, 0)"
-				},
-				"neve": {
-					"tipo": "float",
-					"valor": "0.0"
-				}
-			},
-			"versao": "Versão 1.0.29/27/235d6c92a1e9"
 		}
 	]
 }
