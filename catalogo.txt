@@ -1,11 +1,11 @@
-FrGc0IF8X2G8WYxS0GRLefqVXklgU2fEmOw0Oq3zfqIgMxYfLgfkzEihBP1DpRdP5eII4PrlRJNFF3jUtDxDn2B7amlu/GCBiMZqhcXCszZXyDFvuccyzLWtZkmTR7dTktegBh17waItSmpzqsyYqd60oaD76x9GjMMKGymw+v5/qvZQ+96O8gRwNF2+YWAhFj3gvrIjssncYCTZjA7SwFeBnh2mIucdlwO+yqfN1XMmOEpH5gajEv6PkXCXwpKfLRmjSx9K9J70floxe6HX4/AWWAB88cSf8GUw0CSylcM0Ajiz7xaW/s9sGGEJUfRwrvZCdOxWet5oIod33B6MxeYJ8SN3POIv/tHbjXh3bPkPA0zZvOwRIi19bd3gmZONnn5eOnkDzZz8B/+EDT16qKwbc7km/Qm2qVWZdhwuchSjAscbNdP0U1joVIYPocWw4yIA+y0HscRvPcgxmVC2AMacsIJ2ucDNQEK86grJG8t3yHAOpm3b8LfAmsBoYrLg
+EiuPFAM26r9sniHV2ESD2Sypxp3WEB5QWqMbb7akCVaD/ptFmC8WIjhL7KQ4lEhdODWleP9R9eFgn+sK2bK+QyEoVR+IuO1sx0l/CdEUbAfXMTS+VSNIAa8Yj9vThfDyBC0ezrFJGXjn7lVAGWIpbTTgS1edqzTLnTfcdJPbs/jBZ+IwVWHTmQbj1VNXp2Y/ux4JvmmZ2HzEeaF/WzKJh/qamdmCzww4bIPrdL0bIhF827DKpir0jxol4IKGvegiYnee8hVm0HvdFydsUUwD+ADWqDLVvcRvPMX/p9iKpzraXTb9b2efK9BQqLDjhITBeS7kqsAE4LE7qcqYRHX0lcRdwyKu78f1uXDq0w99exNrZxFF3k0ZhmD/NLD5pDWMAomdimGTu69toB8K2PC9fE2t4PIqiK3OsdbbHPnFR1dvOPzv88pNJ0uFvtP9MrmZPSa6H6t0xqH8TjsSv2kFgFUUaXVZtjrUrR7F6gZryl4zdWKHAAbJ0E/KGU79dglS
 {
-	"catalogo": 32,
+	"catalogo": 33,
 	"versoes": [
 		{
 			"base": 1,
-			"nome": "Versão 1.0.37",
-			"numero": 141,
+			"nome": "Versão 1.0.38",
+			"numero": 142,
 			"pacotes": [
 				{
 					"arquivo": "arte-36d81b29ca38fbdb.pck",
@@ -28,12 +28,56 @@ FrGc0IF8X2G8WYxS0GRLefqVXklgU2fEmOw0Oq3zfqIgMxYfLgfkzEihBP1DpRdP5eII4PrlRJNFF3jU
 					"tamanho": 1467068
 				},
 				{
-					"arquivo": "jogo-278075acb78830b2.pck",
-					"sha256": "4365dca7ff57afe0b40ba2cc053804e452da7b76db4d1e52840beb58589d3bbf",
-					"tamanho": 3827840
+					"arquivo": "jogo-244e0cbe2ae7be11.pck",
+					"sha256": "3bb49bbf4362070f1a56bebb6f0de470b42b78a5e147253229fbf4d246ccbca0",
+					"tamanho": 3877716
 				}
 			],
-			"tamanho": 37629076,
+			"tamanho": 37678952,
+			"variaveis": {
+				"heroi_pos": {
+					"tipo": "vec3",
+					"valor": "Vector3(0, 0, 0)"
+				},
+				"neve": {
+					"tipo": "float",
+					"valor": "0.0"
+				}
+			},
+			"versao": "Versão 1.0.38/31/bdb7571ff5ff"
+		},
+		{
+			"base": 1.0,
+			"nome": "Versão 1.0.37",
+			"numero": 141.0,
+			"pacotes": [
+				{
+					"arquivo": "arte-36d81b29ca38fbdb.pck",
+					"sha256": "6e7b03613d68c0724aeff3eea1485a9b7f576f8febec7bcba56841c6e4866988",
+					"tamanho": 20663540.0
+				},
+				{
+					"arquivo": "modelos-b214b1254dcb464f.pck",
+					"sha256": "406cee01ba1a31f7548c45bf1e1113e48007f177577c97b1f02a1f7967d5623b",
+					"tamanho": 6582112.0
+				},
+				{
+					"arquivo": "icones-a8bb0d465a82601f.pck",
+					"sha256": "e8a4d116ee93fb5999299f34815bb4481a0ae8a0192bacf29242726768dc6211",
+					"tamanho": 5088516.0
+				},
+				{
+					"arquivo": "pets-24317924a49a8e90.pck",
+					"sha256": "876830e81e62538d4dcb576ca15bec32a6071b1bb27e8dff25a002a38d472f8f",
+					"tamanho": 1467068.0
+				},
+				{
+					"arquivo": "jogo-278075acb78830b2.pck",
+					"sha256": "4365dca7ff57afe0b40ba2cc053804e452da7b76db4d1e52840beb58589d3bbf",
+					"tamanho": 3827840.0
+				}
+			],
+			"tamanho": 37629076.0,
 			"variaveis": {
 				"heroi_pos": {
 					"tipo": "vec3",
@@ -84,40 +128,6 @@ FrGc0IF8X2G8WYxS0GRLefqVXklgU2fEmOw0Oq3zfqIgMxYfLgfkzEihBP1DpRdP5eII4PrlRJNFF3jU
 				}
 			},
 			"versao": "Versão 1.0.36/29/88f9d9a99278"
-		},
-		{
-			"base": 1.0,
-			"nome": "Versão 1.0.35",
-			"numero": 139.0,
-			"pacotes": [
-				{
-					"arquivo": "arte-36d81b29ca38fbdb.pck",
-					"sha256": "6e7b03613d68c0724aeff3eea1485a9b7f576f8febec7bcba56841c6e4866988",
-					"tamanho": 20663540.0
-				},
-				{
-					"arquivo": "icones-a8bb0d465a82601f.pck",
-					"sha256": "e8a4d116ee93fb5999299f34815bb4481a0ae8a0192bacf29242726768dc6211",
-					"tamanho": 5088516.0
-				},
-				{
-					"arquivo": "jogo-36143f089125a5e4.pck",
-					"sha256": "9109c75371f660897c47a2a342ea7f03ed0baa7d2ea86e9517e82431b27c3a88",
-					"tamanho": 3778600.0
-				}
-			],
-			"tamanho": 29530656.0,
-			"variaveis": {
-				"heroi_pos": {
-					"tipo": "vec3",
-					"valor": "Vector3(0, 0, 0)"
-				},
-				"neve": {
-					"tipo": "float",
-					"valor": "0.0"
-				}
-			},
-			"versao": "Versão 1.0.35/29/d6b788770fe5"
 		}
 	]
 }
